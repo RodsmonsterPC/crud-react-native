@@ -1,0 +1,25 @@
+{
+  "clientes": [
+    {
+      "id": "8aaa",
+      "nombre": "Rodolfo",
+      "telefono": "8333111080",
+      "correo": "rodo@rodo.com",
+      "empresa": "Pro"
+    },
+    {
+      "id": "54d8",
+      "nombre": "Rodolfo 2 Actualizado",
+      "telefono": "8333111080",
+      "correo": "rodo@rodo2.com",
+      "empresa": "Pro2"
+    },
+    {
+      "id": "4ef6",
+      "nombre": "Rodolfo 3",
+      "telefono": "8333111080",
+      "correo": "rodo@rodo3.com",
+      "empresa": "Pro3"
+    }
+  ]
+}
